@@ -1,5 +1,3 @@
-## File structure
-
 A file is composed of blocks linked together in the manner of a linked list:
 
 ![File structure](http://cdn.img42.com/902398620416b8d79024c0e5b1119a2d.png)
