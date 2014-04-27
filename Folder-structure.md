@@ -1,7 +1,7 @@
 In TeaSafe, folders are like files in that they are constructed from file blocks. A given folder consists of a number of byte sequences:
 
 1. An 8 byte sequence. This stores the number of 'entries' inside of the folder
-2. An arbitrary number of 264 byte sequences. Each _i_th byte sequence is metadata for a given entry in the folder. An entry is either a file or a folder.
+2. An arbitrary number of 264 byte sequences. Each ith byte sequence is metadata for a given entry in the folder. An entry is either a file or a folder.
 
 When a new entry is added to the folder the 64 bit counter is incremented and a new 264 byte sequence is appended to the entry data that represents the folder. The structure of this sequence is depicted below:
 
