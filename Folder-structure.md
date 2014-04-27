@@ -9,4 +9,4 @@ When a new entry is added to the folder the 64 bit counter is incremented and a 
 
 As shown the filename can have a maximum of 255 characters. The end of the name is delimited by a null byte.
 
-Thus, the whole folder structure is a chain of metadata elements. When a new entry is added, a new metadata element is either appended to the end or overwrites an old metadata element if the latter is found to 'not be in use'.  It will not be in use if the associated entry was at some point deleted; this will be indicated by the first bit of the element being in an unset state.
+Thus, the whole folder structure is a chain of metadata elements. When a new entry is added, a new metadata element is either appended to the end or overwrites an old metadata element if the latter is found to 'not be in use'.  It won't be in use if the associated entry was at some point deleted; this will be indicated by the first bit of the element being in an unset state.
