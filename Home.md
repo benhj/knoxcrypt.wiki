@@ -13,6 +13,6 @@ Although as shown the blocks are linked together in a contiguous manner, any blo
 * The number of blocks indicates the size of the TeaSafe image.
 * Blocks are allocated on a first come first serve basis. 
 * Allocation is represented by a volume bitmap located near the start of the file system. 
-* For allocated file block 45 (I've just chosen this one at randoml), bit 45 in the bitmap is set. 
-* Unallocated file blocks remain unset. 
+* For allocated file block 45 (I've just chosen this one at random), bit 45 in the bitmap is set to 1
+* Unallocated file blocks remain unset (set to 0).
 * When files are unlinked (or truncated),  the comprising block bits are unset and the blocks are free to be reused. 
